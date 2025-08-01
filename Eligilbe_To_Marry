@@ -1,0 +1,14 @@
+import java.util.*;
+
+class Eligible_To_Marry {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int num = sc.nextInt();
+        System.out.println("Enter your age");
+        if (num > 18) {
+            System.out.println("Congratulations!You are eligible to Marry!");
+        } else {
+            System.out.println("You are not eligilbe to Marry!");
+        }
+    }
+}
